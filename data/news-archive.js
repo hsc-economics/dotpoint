@@ -13,7 +13,12 @@ globalThis.DP_NEWS_ARCHIVE = [
   "dotpoints": [
    "int-trade"
   ],
-  "also": []
+  "also": [
+   {
+    "outlet": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-01/greens-back-eu-fta-sidelining-coalition/107444236"
+   }
+  ]
  },
  {
   "id": "n-decb0251db",
@@ -26,6 +31,20 @@ globalThis.DP_NEWS_ARCHIVE = [
   "keyFigure": "",
   "dotpoints": [
    "iss-terms-of-trade"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-340c3c5a6d",
+  "title": "Millions of public sector workers face wage cut under Labour’s 2.4% pay rise limit",
+  "date": "2026-12-01",
+  "published": "2026-11-30T19:55:48Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/society/2026/nov/30/labour-unions-public-sector-pay-real-terms-cut",
+  "desc": "Unions says chancellor’s proposed cap for nurses, prison officers and council staff is ‘disgraceful’ amid cost of living crisis",
+  "keyFigure": "2.4%",
+  "dotpoints": [
+   "hh-min-wage"
   ],
   "also": []
  },
