@@ -2,6 +2,34 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-404b551d9b",
+  "title": "Some Scots in higher council tax bands to get £100 energy payment",
+  "date": "2026-11-30",
+  "published": "2026-11-30T10:10:09Z",
+  "outlet": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o",
+  "desc": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
+  "keyFigure": "£100",
+  "dotpoints": [
+   "gov-tax-reform"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-41b2b093a2",
+  "title": "Chancellor to write to households advising them to fix energy bill tariffs",
+  "date": "2026-11-30",
+  "published": "2026-11-30T09:44:51Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain",
+  "desc": "Millions of people face jump in costs when price cap in Great Britain rises by 26% in January",
+  "keyFigure": "26%",
+  "dotpoints": [
+   "glb-protection"
+  ],
+  "also": []
+ },
+ {
   "id": "n-bca5568a81",
   "title": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
   "date": "2026-11-30",
