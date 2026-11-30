@@ -2,6 +2,34 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-bca5568a81",
+  "title": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
+  "date": "2026-11-30",
+  "published": "2026-11-29T20:53:16Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
+  "desc": "US treasury division that regulates banks says it was in ‘unsafe or unsound condition to transact business’",
+  "keyFigure": "",
+  "dotpoints": [
+   "fin-role"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-3ae51ee920",
+  "title": "Proposed changes will give super funds more flexibility. What does it mean for your super?",
+  "date": "2026-11-30",
+  "published": "2026-11-29T19:08:12Z",
+  "outlet": "The Conversation",
+  "url": "https://theconversation.com/proposed-changes-will-give-super-funds-more-flexibility-what-does-it-mean-for-your-super-296943",
+  "desc": "Treasurer Jim Chalmers wants super funds to be able to invest up to 5% in riskier long-term bets in housing and clean energy.",
+  "keyFigure": "5%",
+  "dotpoints": [
+   "fin-super"
+  ],
+  "also": []
+ },
+ {
   "id": "n-ce395d6dd1",
   "title": "Banks may pass on £1.5bn tax rise to customers, warns Bank of England chief",
   "date": "2026-11-27",
