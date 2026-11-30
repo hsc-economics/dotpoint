@@ -2,6 +2,81 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-e464766325",
+  "title": "Greens to back Labor’s EU trade deal after a decade of talks with trading bloc",
+  "date": "2026-12-01",
+  "published": "2026-11-30T20:54:51Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal",
+  "desc": "Under the agreement 98% of Australia’s goods exported to the EU will be duty-free",
+  "keyFigure": "98%",
+  "dotpoints": [
+   "int-trade"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-decb0251db",
+  "title": "Specialised camera captures pollution spewing into the air over LNG plant",
+  "date": "2026-12-01",
+  "published": "2026-11-30T20:41:24Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-01/inpex-ichthys-lng-gas-plant-infrared-camera-shows-pollution-nt/107426526",
+  "desc": "Highly-specialised infrared cameras have made emissions from one of Australia's biggest oil and gas facilities, including of cancer-causing benzene, visible to the naked eye for the first time.",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-terms-of-trade"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-d4dc96f361",
+  "title": "Should Australia slow down the data centre boom to fight inflation?",
+  "date": "2026-12-01",
+  "published": "2026-11-30T19:09:09Z",
+  "outlet": "The Conversation",
+  "url": "https://theconversation.com/should-australia-slow-down-the-data-centre-boom-to-fight-inflation-297649",
+  "desc": "If governments want to take pressure off the Reserve Bank to keep lifting interest rates, there’s more they could do beyond tackling their own budgets.",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-inflation-measure"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-3936429b81",
+  "title": "Australia records ‘largest and fastest’ fall in house prices in 40 years as buyers flee market",
+  "date": "2026-12-01",
+  "published": "2026-11-30T13:01:53Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/2026/dec/01/australia-housing-downturn-largest-and-fastest-price-fall-buyers-flee-market-interest-rates",
+  "desc": "With interest rates at 18-year high, Sydney’s median house price fell 2% in November to be nearly 12% below peak",
+  "keyFigure": "2%",
+  "dotpoints": [
+   "fin-housing"
+  ],
+  "also": [
+   {
+    "outlet": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-01/house-prices-fall-biggest-slide-in-40-years/107436194"
+   }
+  ]
+ },
+ {
+  "id": "n-e673985cb2",
+  "title": "Energy market operator warns reliability at risk if renewable rollout runs over",
+  "date": "2026-12-01",
+  "published": "2026-11-30T13:00:00Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-01/grid-boss-warns-of-reliability-as-coal-closures-escalate/107443724",
+  "desc": "With multiple coal-fired power stations set to close in the next few years, Australia's Energy Market Operator warns reliability could be affected by delays in the rollout of renewables.",
+  "keyFigure": "",
+  "dotpoints": [
+   "env-targets"
+  ],
+  "also": []
+ },
+ {
   "id": "n-404b551d9b",
   "title": "Some Scots in higher council tax bands to get £100 energy payment",
   "date": "2026-11-30",
