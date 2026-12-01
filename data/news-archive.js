@@ -2,6 +2,93 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-f5b4375853",
+  "title": "Threat of cyber-attacks today akin to that of war in 1939, head of UK financial regulator says",
+  "date": "2026-12-02",
+  "published": "2026-12-01T17:00:06Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/technology/2026/dec/01/cyber-attacks-threat-nikhil-rathi-financial-conduct-authority",
+  "desc": "Nikhil Rathi says financial sector could be at risk because public authorities and banks have delayed building proper defences",
+  "keyFigure": "",
+  "dotpoints": [
+   "mkt-gov-intervention"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-64e2fb26c7",
+  "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+  "date": "2026-12-02",
+  "published": "2026-12-01T16:46:54Z",
+  "outlet": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo",
+  "desc": "The Treasury has warned government departments against offering more than they can afford next year.",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-inflation-measure",
+   "lm-safety-net"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-51f2e059b7",
+  "title": "‘A gas tax is something I really support’: cracks appear in federal Labor as MPs call for ‘bold’ action from Albanese",
+  "date": "2026-12-02",
+  "published": "2026-12-01T14:00:04Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/2026/dec/02/a-gas-tax-is-something-i-really-support-cracks-appear-in-federal-labor-as-mps-call-for-bold-action-from-albanese",
+  "desc": "Exclusive: In wake of Victoria election disaster, prime minister faces calls from parliamentary colleagues to revisit taxes on big business",
+  "keyFigure": "",
+  "dotpoints": [
+   "gov-tax-reform"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-5796df6b33",
+  "title": "Reserve Bank chief says she has the ‘guts’ to fight ‘uncomfortably’ high inflation",
+  "date": "2026-12-01",
+  "published": "2026-12-01T11:25:40Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/2026/dec/01/reserve-bank-chief-warns-against-random-spending-cuts-to-fight-uncomfortably-high-inflation",
+  "desc": "Michele Bullock says spending cuts could help fight price pressure but interest rates remained the best weapon",
+  "keyFigure": "",
+  "dotpoints": [
+   "mp-cash-rate",
+   "iss-inflation-measure"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-5fa47905b7",
+  "title": "RBA governor warns of more pain to bring inflation down",
+  "date": "2026-12-01",
+  "published": "2026-12-01T09:15:57Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-01/interest-rate-hike-or-hold-decision-next-week/107446244",
+  "desc": "RBA governor Michelle Bullock says interest rates are already weighing on the economy, but with risks on inflation and unemployment, the central bank must remain \"agile\" and be ready to change course.",
+  "keyFigure": "",
+  "dotpoints": [
+   "mp-cash-rate",
+   "iss-inflation-measure"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-8d53158432",
+  "title": "Perth's housing downturn exposes emerging pressures on WA's finances",
+  "date": "2026-12-01",
+  "published": "2026-12-01T05:07:30Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-01/real-estate-downturn-takes-bite-out-of-wa-budget-balance/107446804",
+  "desc": "A cooling property market has scuttled hundreds of millions of dollars in stamp duty revenue, and iron-ore royalties, usually a reliable source of cash for the state's coffers, has come off the boil.",
+  "keyFigure": "",
+  "dotpoints": [
+   "fin-housing"
+  ],
+  "also": []
+ },
+ {
   "id": "n-e464766325",
   "title": "Greens to back Labor’s EU trade deal after a decade of talks with trading bloc",
   "date": "2026-12-01",
@@ -19,6 +106,20 @@ globalThis.DP_NEWS_ARCHIVE = [
     "url": "https://www.abc.net.au/news/2026-12-01/greens-back-eu-fta-sidelining-coalition/107444236"
    }
   ]
+ },
+ {
+  "id": "n-6749b3c4de",
+  "title": "From woe to joy, Australia's thoughts on the property market decline",
+  "date": "2026-12-01",
+  "published": "2026-11-30T20:51:23Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-01/asx-markets-business-live-news-december-1-2026/107445458",
+  "desc": "Australia's housing market downturn isn't being felt evenly, with different swings in different parts of the country and different property types.",
+  "keyFigure": "",
+  "dotpoints": [
+   "fin-housing"
+  ],
+  "also": []
  },
  {
   "id": "n-decb0251db",
