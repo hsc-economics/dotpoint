@@ -2,6 +2,79 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-095cd3aa04",
+  "title": "Virgin cabin crew set for pay rises of up to 42pc as rival union prepares strike action",
+  "date": "2026-12-02",
+  "published": "2026-12-02T05:22:48Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-02/virgin-flight-crew-reach-pay-deal-after-strike-threat/107452694",
+  "desc": "Virgin Australia cabin crew are set for pay rises of up to 42 per cent over three years, with a major new agreement also delivering penalty rates for the first time.",
+  "keyFigure": "42%",
+  "dotpoints": [
+   "lm-safety-net",
+   "hh-min-wage"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-446de08358",
+  "title": "Australia’s economic growth has slowed, making another RBA rate hike less likely",
+  "date": "2026-12-02",
+  "published": "2026-12-02T04:17:44Z",
+  "outlet": "The Conversation",
+  "url": "https://theconversation.com/australias-economic-growth-has-slowed-making-another-rba-rate-hike-less-likely-297838",
+  "desc": "Does this mean we are close to a recession?",
+  "keyFigure": "",
+  "dotpoints": [
+   "mp-cash-rate",
+   "iss-growth-real-gdp"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-945981057e",
+  "title": "Property price fall surprises RBA as Bullock warns of further rate rises – video",
+  "date": "2026-12-02",
+  "published": "2026-12-02T03:43:05Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/video/2026/dec/02/property-price-fall-surprises-rba-as-bullock-warns-of-further-interest-rate-rises-video",
+  "desc": "The Reserve Bank governor, Michele Bullock, has acknowledged property prices have fallen ‘much more than we thought’, partly due to higher interest rates and changes to property tax settings.",
+  "keyFigure": "",
+  "dotpoints": [
+   "mp-cash-rate"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-c0f3939a88",
+  "title": "Economy 'feisty' in the face of five interest rate hikes",
+  "date": "2026-12-02",
+  "published": "2026-12-02T00:39:17Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-02/gdp-q3-economic-growth/107450724",
+  "desc": "GDP growth slows to 1.9 per cent in the third quarter, coming in weaker than expected.",
+  "keyFigure": "1.9%",
+  "dotpoints": [
+   "mp-cash-rate"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-e3d9c5be6f",
+  "title": "Australia urges US to avoid tariffs on lamb imports",
+  "date": "2026-12-02",
+  "published": "2026-12-01T20:55:25Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-02/us-government-urged-drop-lamb-import-tariff-australia/107449956",
+  "desc": "Australia's ambassador says any restriction on imports would push up prices for lamb meat in the US and risk damaging the growing popularity of the protein amongst local consumers.",
+  "keyFigure": "",
+  "dotpoints": [
+   "glb-protection",
+   "int-trade"
+  ],
+  "also": []
+ },
+ {
   "id": "n-f5b4375853",
   "title": "Threat of cyber-attacks today akin to that of war in 1939, head of UK financial regulator says",
   "date": "2026-12-02",
