@@ -2,6 +2,39 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-1b92348a41",
+  "title": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
+  "date": "2026-12-03",
+  "published": "2026-12-02T15:27:49Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
+  "desc": "Kanishka Narayan urge public to protect themselves after government warnings to stock up on food and water",
+  "keyFigure": "",
+  "dotpoints": [
+   "fin-role"
+  ],
+  "also": [
+   {
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o"
+   }
+  ]
+ },
+ {
+  "id": "n-ea79aa3a55",
+  "title": "Australia is not in a recession, but there truly is no reason to wish for things to be any worse",
+  "date": "2026-12-03",
+  "published": "2026-12-02T14:00:36Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/grogonomics/2026/dec/03/australia-is-not-in-a-recession-but-there-truly-is-no-reason-to-wish-for-things-to-be-any-worse",
+  "desc": "A slower economy with higher unemployment will only lead to more pain for no gain",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-growth-real-gdp"
+  ],
+  "also": []
+ },
+ {
   "id": "n-095cd3aa04",
   "title": "Virgin cabin crew set for pay rises of up to 42pc as rival union prepares strike action",
   "date": "2026-12-02",
@@ -42,6 +75,20 @@ globalThis.DP_NEWS_ARCHIVE = [
   "keyFigure": "",
   "dotpoints": [
    "mp-cash-rate"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-e625174631",
+  "title": "Jim Chalmers concedes federal Labor is on notice, but rejects calls for policy reset and gas tax",
+  "date": "2026-12-02",
+  "published": "2026-12-02T03:42:01Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending",
+  "desc": "Treasurer defends government reforms as national accounts figures show a slowing economy through the three months to September",
+  "keyFigure": "",
+  "dotpoints": [
+   "gov-tax-reform"
   ],
   "also": []
  },
