@@ -2,6 +2,78 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-12363b189a",
+  "title": "CommBank boss says fall in house prices makes market more sustainable",
+  "date": "2026-12-04",
+  "published": "2026-12-03T19:59:51Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-04/matt-comyn-defends-tax-changes/107457992",
+  "desc": "CommBank CEO Matt Comyn calls for policy bravery as the government faces pressure over the role budget tax changes played in the housing price slump.",
+  "keyFigure": "",
+  "dotpoints": [
+   "fin-housing"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-14c5ac4246",
+  "title": "Scotland to freeze higher tax thresholds in effort to plug spending gap",
+  "date": "2026-12-04",
+  "published": "2026-12-03T19:16:09Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/politics/2026/dec/03/scotland-budget-freeze-higher-tax-thresholds-private-jets-spending-gap",
+  "desc": "Jenny Gilruth’s first budget, criticised by some finance bodies for lack of transparency, also includes 400% duty rise for private jets",
+  "keyFigure": "400%",
+  "dotpoints": [
+   "gov-tax-reform"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-5a030fb849",
+  "title": "Scottish Budget 2027-28: What could you be paying in tax?",
+  "date": "2026-12-04",
+  "published": "2026-12-03T19:07:34Z",
+  "outlet": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cw9876neegg6o",
+  "desc": "A guide to how your tax bill will affected by the latest Scottish government budget.",
+  "keyFigure": "",
+  "dotpoints": [
+   "fp-stance",
+   "gov-tax-reform"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-ad37ff260c",
+  "title": "Australia 'flirting with recession' but some feel they're already in one",
+  "date": "2026-12-04",
+  "published": "2026-12-03T18:00:00Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-04/australian-workers-businesses-economic-slowdown-recession/107452834",
+  "desc": "As the economy slows, workers and businesses are already feeling the burden of higher interest rates, inflation and unemployment.",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-growth-real-gdp"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-987ae72c23",
+  "title": "Sweeping cuts, lower tax collection in mid-year budget update",
+  "date": "2026-12-03",
+  "published": "2026-12-03T11:30:00Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-03/lower-tax-collection-sweeping-cuts-in-mid-year-budget/107456538",
+  "desc": "Treasurer Jim Chalmers will hand down the mid-year budget later this month, in what he describes as a \"difficult period\" for the economy.",
+  "keyFigure": "",
+  "dotpoints": [
+   "fp-stance",
+   "gov-tax-reform"
+  ],
+  "also": []
+ },
+ {
   "id": "n-1b92348a41",
   "title": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
   "date": "2026-12-03",
