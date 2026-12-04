@@ -2,6 +2,48 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-ccc5a56007",
+  "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+  "date": "2026-12-05",
+  "published": "2026-12-04T17:01:21Z",
+  "outlet": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
+  "desc": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+  "keyFigure": "",
+  "dotpoints": [
+   "fin-role"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-2b258c92e6",
+  "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
+  "date": "2026-12-05",
+  "published": "2026-12-04T14:00:56Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
+  "desc": "From job advertisements to cover letters and interviews with faceless avatars, artificial intelligence is rewriting the world of job-seeking",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-unemployment-rate"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-cc2a53070d",
+  "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
+  "date": "2026-12-05",
+  "published": "2026-12-04T13:41:07Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+  "desc": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobs than previously reported",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-unemployment-rate"
+  ],
+  "also": []
+ },
+ {
   "id": "n-8b5ae6a91b",
   "title": "OECD upgrades UK growth outlook but says inflation risks remain",
   "date": "2026-12-04",
@@ -84,6 +126,21 @@ globalThis.DP_NEWS_ARCHIVE = [
   "keyFigure": "",
   "dotpoints": [
    "iss-growth-real-gdp"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-6282d20d91",
+  "title": "Jim Chalmers preparing ‘quite substantial’ cuts to fight inflation as he warns of $14bn budget hit",
+  "date": "2026-12-03",
+  "published": "2026-12-03T11:30:49Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/2026/dec/03/jim-chalmers-preparing-quite-substantial-cuts-to-fight-inflation-as-he-warns-of-14bn-budget-hit",
+  "desc": "Exclusive: The treasurer on the ‘disaster’ of the Victorian election, his commitment to property tax changes – and the bite of interest rates",
+  "keyFigure": "$14bn",
+  "dotpoints": [
+   "iss-inflation-measure",
+   "fp-stance"
   ],
   "also": []
  },
