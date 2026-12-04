@@ -2,6 +2,35 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-8b5ae6a91b",
+  "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+  "date": "2026-12-04",
+  "published": "2026-12-04T10:51:22Z",
+  "outlet": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
+  "desc": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-inflation-measure"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-4b4dac8e18",
+  "title": "Australian inflation rate predicted to dip below OECD average in 2027 as real wages increase – barely",
+  "date": "2026-12-04",
+  "published": "2026-12-04T10:00:41Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/04/australian-inflation-rate-predicted-to-dip-below-oecd-average-in-2027-as-real-wages-increase-barely",
+  "desc": "Economists say recent figures also ‘dispel the myth’ that productivity growth over the last six months has been ‘stagnant’",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-inflation-measure",
+   "hh-min-wage"
+  ],
+  "also": []
+ },
+ {
   "id": "n-12363b189a",
   "title": "CommBank boss says fall in house prices makes market more sustainable",
   "date": "2026-12-04",
