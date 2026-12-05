@@ -2,6 +2,21 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-93c4d0221b",
+  "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
+  "date": "2026-12-05",
+  "published": "2026-12-05T12:00:26Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+  "desc": "Store owners reliant on imported goods say slew of levies means they have been forced to pass cost rises to shoppers",
+  "keyFigure": "",
+  "dotpoints": [
+   "glb-protection",
+   "gov-tax-reform"
+  ],
+  "also": []
+ },
+ {
   "id": "n-ccc5a56007",
   "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
   "date": "2026-12-05",
