@@ -2,6 +2,35 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-033ada211d",
+  "title": "With no set recession definition, knowing when we're in one can be hazy",
+  "date": "2026-12-07",
+  "published": "2026-12-06T18:33:28Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-07/is-australia-heading-for-recession-how-to-know/107424732",
+  "desc": "Between rate hikes, inflation and rising unemployment, it can be hard to avoid talk of a possible recession.",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-growth-real-gdp"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-ecb2efcfc7",
+  "title": "Sydney auction clearance rate remains on six-year low ahead of Reserve Bank meeting",
+  "date": "2026-12-07",
+  "published": "2026-12-06T14:00:59Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting",
+  "desc": "More than half of properties auctioned in week ending Sunday fail to sell, taking national clearance rate to 44.4%, according to Cotality data",
+  "keyFigure": "44.4%",
+  "dotpoints": [
+   "mp-cash-rate",
+   "fin-role"
+  ],
+  "also": []
+ },
+ {
   "id": "n-e227324c63",
   "title": "Australians were swindled into letting the housing market become a proxy for the economy. How can Albanese fix the mess?",
   "date": "2026-12-06",
