@@ -2,6 +2,34 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-e227324c63",
+  "title": "Australians were swindled into letting the housing market become a proxy for the economy. How can Albanese fix the mess?",
+  "date": "2026-12-06",
+  "published": "2026-12-05T19:00:35Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/commentisfree/2026/dec/06/how-can-albanese-fix-australias-broken-housing-market-property-economy",
+  "desc": "Nations that experimented with a housing-dominated economy hit the wall during the GFC.",
+  "keyFigure": "",
+  "dotpoints": [
+   "fin-housing"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-824f5998c2",
+  "title": "RBA FOI documents reveal financial contagion fears",
+  "date": "2026-12-06",
+  "published": "2026-12-05T18:00:00Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-06/documents-show-risk-to-economy-of-private-credit/107461292",
+  "desc": "In a heavily redacted 153-page document obtained by the ABC, the Reserve Bank has highlighted its concerns about threats posed by private credit.",
+  "keyFigure": "",
+  "dotpoints": [
+   "mp-cash-rate"
+  ],
+  "also": []
+ },
+ {
   "id": "n-93c4d0221b",
   "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
   "date": "2026-12-05",
