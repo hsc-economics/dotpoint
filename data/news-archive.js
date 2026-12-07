@@ -2,6 +2,76 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-1cb362afdb",
+  "title": "UK house prices rise but market remains subdued, says Lloyds",
+  "date": "2026-12-07",
+  "published": "2026-12-07T08:10:28Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/money/2026/dec/07/uk-housing-market-returns-to-growth-but-house-prices-remain-subdued-says-lloyds",
+  "desc": "First rise in prices since June belies fact prices are lower than a year ago with a sluggish market forecast into 2027",
+  "keyFigure": "",
+  "dotpoints": [
+   "fin-housing"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-d91dc6caf7",
+  "title": "Australia’s unemployment rate to creep only slightly higher, Myefo predicts – despite ‘pretty soft’ economy",
+  "date": "2026-12-07",
+  "published": "2026-12-07T06:00:19Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/07/jim-chalmers-mid-year-budget-australia-unemployment-rate-myefo-economy",
+  "desc": "Jim Chalmers flags ‘focus on savings’ to fight inflation in mid-year budget update, as Chris Minns says NSW is ‘open to taking a haircut’",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-unemployment-rate"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-dc398a5e6c",
+  "title": "Shrinking tubs, higher prices: the climate crisis is the Grinch for Christmas chocolate",
+  "date": "2026-12-07",
+  "published": "2026-12-07T06:00:17Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/07/shrinking-tubs-higher-prices-why-the-climate-crisis-is-the-grinch-for-christmas-chocolate",
+  "desc": "From Quality Street to Celebrations, Toblerone to Terry’s Chocolate Orange, cocoa price hikes have hit festive confectionery hard",
+  "keyFigure": "",
+  "dotpoints": [
+   "env-targets"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-0d37d714e3",
+  "title": "More jobs to go and households to rein in spending in 2027, Treasury says",
+  "date": "2026-12-07",
+  "published": "2026-12-07T06:00:11Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-07/treasury-forecasts-high-unemployment-and-weaker-households/107470994",
+  "desc": "Treasury expects the unemployment rate will reach 5.25 per cent next financial year, equivalent to more than 100,000 job losses.",
+  "keyFigure": "5.25%",
+  "dotpoints": [
+   "iss-unemployment-rate"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-b910ff7777",
+  "title": "Biggest UK employers warn of jobs market slowdown amid concerns over economy",
+  "date": "2026-12-07",
+  "published": "2026-12-07T05:00:16Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
+  "desc": "Temporary recruitment fell at steepest rate in over a year last month, alongside a modest drop in permanent hiring",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-unemployment-rate"
+  ],
+  "also": []
+ },
+ {
   "id": "n-fc095821d4",
   "title": "Will more budget airlines go bankrupt and ticket prices go up?",
   "date": "2026-12-07",
