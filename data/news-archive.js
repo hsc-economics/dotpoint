@@ -2,6 +2,49 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-fc095821d4",
+  "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+  "date": "2026-12-07",
+  "published": "2026-12-07T00:05:38Z",
+  "outlet": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go",
+  "desc": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+  "keyFigure": "",
+  "dotpoints": [
+   "fp-stance"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-155a2849ad",
+  "title": "Australian banks are marking up the average mortgage repayment by $8,000 a year – new research",
+  "date": "2026-12-07",
+  "published": "2026-12-06T19:10:19Z",
+  "outlet": "The Conversation",
+  "url": "https://theconversation.com/australian-banks-are-marking-up-the-average-mortgage-repayment-by-8-000-a-year-new-research-296291",
+  "desc": "The extra profit that banks make on your mortgage could cost more than $200,000 over the life of an average loan.",
+  "keyFigure": "$8,000",
+  "dotpoints": [
+   "fin-housing",
+   "fin-role"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-80b6835125",
+  "title": "About 600 investors who switched into self-managed super funds may lose it",
+  "date": "2026-12-07",
+  "published": "2026-12-06T18:38:16Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-07/600-australians-lost-super-after-australian-fiduciaries-collapse/107457524",
+  "desc": "About 600 Australian retail investors who lost $160 million in the collapse of the Australian Fiduciaries fund are fighting to recover their money.",
+  "keyFigure": "$160 million",
+  "dotpoints": [
+   "fin-super"
+  ],
+  "also": []
+ },
+ {
   "id": "n-033ada211d",
   "title": "With no set recession definition, knowing when we're in one can be hazy",
   "date": "2026-12-07",
