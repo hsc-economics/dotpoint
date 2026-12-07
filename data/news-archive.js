@@ -2,6 +2,76 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-124495c98f",
+  "title": "Grid run mostly on renewables is cheapest 'if you care about net zero or not'",
+  "date": "2026-12-08",
+  "published": "2026-12-07T18:39:42Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-08/renewable-dominant-grid-cheapest-gencost-shows/107462426",
+  "desc": "Australia's science agency and the energy market operator say renewable energy sources remain the cheapest way to build new electricity generation.",
+  "keyFigure": "",
+  "dotpoints": [
+   "env-targets"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-776696cb72",
+  "title": "Australia's mortgage borrowers under pressure in turbulent housing market",
+  "date": "2026-12-08",
+  "published": "2026-12-07T18:00:00Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-08/2026-australia-housing-market-wrap-mortgage-rental-pain/107442332",
+  "desc": "The 2026 housing market has been a wild ride.",
+  "keyFigure": "",
+  "dotpoints": [
+   "fin-housing"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-91bb2ef32d",
+  "title": "Report calls for government spending transparency",
+  "date": "2026-12-08",
+  "published": "2026-12-07T15:36:27Z",
+  "outlet": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cmewv781exqgo",
+  "desc": "Report says it is more important than ever the government can demonstrate how public money is spent.",
+  "keyFigure": "",
+  "dotpoints": [
+   "fp-stance"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-8de887007a",
+  "title": "Chevron’s LNG plant in WA burned off six times more gas than expected, FoI reveals",
+  "date": "2026-12-08",
+  "published": "2026-12-07T14:00:27Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/2026/dec/08/chevron-lng-pilbara-greenhouse-gas-footprint-methane-flaring-six-times-higher",
+  "desc": "Documents show greenhouse gas footprint of Gorgon project off Pilbara coast significantly larger than estimated, while also releasing unburned methane",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-terms-of-trade"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-881f30e41e",
+  "title": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
+  "date": "2026-12-07",
+  "published": "2026-12-07T11:00:23Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
+  "desc": "Young people ‘still connecting’ despite tightening budgets as more choose low-cost dates over high-end extravagance",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-inflation-measure"
+  ],
+  "also": []
+ },
+ {
   "id": "n-1cb362afdb",
   "title": "UK house prices rise but market remains subdued, says Lloyds",
   "date": "2026-12-07",
