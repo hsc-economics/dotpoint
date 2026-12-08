@@ -2,6 +2,20 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-b4d2e71bdd",
+  "title": "From tax cuts to AI: Schumer outlines Democrats’ priorities for next Congress",
+  "date": "2026-12-08",
+  "published": "2026-12-07T23:36:26Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+  "desc": "The incoming Senate majority leader debuted his plans on the Senate floor, which include undoing healthcare cuts, ending Iran war and regulating AI",
+  "keyFigure": "",
+  "dotpoints": [
+   "gov-tax-reform"
+  ],
+  "also": []
+ },
+ {
   "id": "n-124495c98f",
   "title": "Grid run mostly on renewables is cheapest 'if you care about net zero or not'",
   "date": "2026-12-08",
