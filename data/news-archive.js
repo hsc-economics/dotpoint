@@ -2,6 +2,84 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-e6ed472010",
+  "title": "India to release bulk whisky held in trade tariff row",
+  "date": "2026-12-08",
+  "published": "2026-12-08T11:13:22Z",
+  "outlet": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo",
+  "desc": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
+  "keyFigure": "",
+  "dotpoints": [
+   "glb-protection"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-47424f4f70",
+  "title": "Hold the festive cheer on the RBA’s interest rates decision. There’s more work to be done to tackle inflation",
+  "date": "2026-12-08",
+  "published": "2026-12-08T09:44:49Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/2026/dec/08/hold-the-festive-cheer-on-the-rbas-interest-rates-decision-theres-more-work-to-be-done-to-tackle-inflation",
+  "desc": "Three things we learned from the Reserve Bank of Australia’s decision to hold rates at 4.85%",
+  "keyFigure": "4.85%",
+  "dotpoints": [
+   "mp-cash-rate",
+   "iss-inflation-measure"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-11fd761510",
+  "title": "RBA interest rates: Reserve Bank governor says ‘difficult year’ ahead despite board decision to keep cash rate on hold",
+  "date": "2026-12-08",
+  "published": "2026-12-08T09:26:48Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+  "desc": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year",
+  "keyFigure": "4.85%",
+  "dotpoints": [
+   "mp-cash-rate",
+   "fin-role"
+  ],
+  "also": [
+   {
+    "outlet": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602"
+   }
+  ]
+ },
+ {
+  "id": "n-459066de9d",
+  "title": "RBA holds steady as it faces a tricky balancing act between jobs and inflation",
+  "date": "2026-12-08",
+  "published": "2026-12-08T04:53:33Z",
+  "outlet": "The Conversation",
+  "url": "https://theconversation.com/rba-holds-steady-as-it-faces-a-tricky-balancing-act-between-jobs-and-inflation-298250",
+  "desc": "It is far from clear that today’s decision signals the start of a rate cutting cycle in 2027.",
+  "keyFigure": "",
+  "dotpoints": [
+   "mp-cash-rate",
+   "iss-inflation-measure"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-ae0463e58c",
+  "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
+  "date": "2026-12-08",
+  "published": "2026-12-08T04:30:00Z",
+  "outlet": "Reserve Bank of Australia",
+  "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+  "desc": "At its meeting today, the Board decided to leave the cash rate target unchanged at 4.85 per cent.",
+  "keyFigure": "4.85%",
+  "dotpoints": [
+   "mp-cash-rate"
+  ],
+  "also": []
+ },
+ {
   "id": "n-b4d2e71bdd",
   "title": "From tax cuts to AI: Schumer outlines Democrats’ priorities for next Congress",
   "date": "2026-12-08",
