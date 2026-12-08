@@ -2,6 +2,69 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-0dba1a5dbd",
+  "title": "Labour should be bolder than the Tories with stamp duty on shares – just abolish it",
+  "date": "2026-12-09",
+  "published": "2026-12-08T18:20:37Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-should-be-bolder-than-the-tories-over-stamp-duty-on-shares-just-abolish-it",
+  "desc": "The 0.5% levy is bad for UK growth and investment – no wonder global stock markets shy away from following suit",
+  "keyFigure": "0.5%",
+  "dotpoints": [
+   "fin-role"
+  ],
+  "also": [
+   {
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo"
+   }
+  ]
+ },
+ {
+  "id": "n-e0a032d75c",
+  "title": "Mortgage stress rising as research reveals huge daily cost of rate rises",
+  "date": "2026-12-09",
+  "published": "2026-12-08T18:00:00Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-09/rate-rises-cost-68m-a-day/107476382",
+  "desc": "Australian mortgage holders are paying a staggering $68 million a day in interest charges because of this year's five rate hikes, new research reveals.",
+  "keyFigure": "$68 million",
+  "dotpoints": [
+   "mp-cash-rate",
+   "fin-housing"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-86ad8776ce",
+  "title": "Borrowers should budget for a tough year in 2027",
+  "date": "2026-12-09",
+  "published": "2026-12-08T18:00:00Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-09/should-you-budget-for-further-interest-rate-hikes-in-2027/107473848",
+  "desc": "After five interest rate hikes this past year and inflation increasing more than the Reserve Bank would like, here's how to budget for the year ahead.",
+  "keyFigure": "",
+  "dotpoints": [
+   "fp-stance"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-fafa95f103",
+  "title": "Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals",
+  "date": "2026-12-09",
+  "published": "2026-12-08T15:27:35Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals",
+  "desc": "Volkswagen-owned carmaker says proposed job cuts are needed as its ‘economic survival and future are at stake’",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-unemployment-rate",
+   "lm-safety-net"
+  ],
+  "also": []
+ },
+ {
   "id": "n-e6ed472010",
   "title": "India to release bulk whisky held in trade tariff row",
   "date": "2026-12-08",
