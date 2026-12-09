@@ -2,6 +2,34 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-67029538d0",
+  "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’",
+  "date": "2026-12-10",
+  "published": "2026-12-09T14:30:21Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
+  "desc": "Diversify EU proposals will restrict access to markets if necessary and ‘act in advance’ to stop trade dependencies",
+  "keyFigure": "",
+  "dotpoints": [
+   "glb-protection"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-b04aca7c46",
+  "title": "Could climate change push up sugar prices?",
+  "date": "2026-12-09",
+  "published": "2026-12-09T06:25:53Z",
+  "outlet": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo",
+  "desc": "Slough sugar factory warns climate change could drive up prices.",
+  "keyFigure": "",
+  "dotpoints": [
+   "env-targets"
+  ],
+  "also": []
+ },
+ {
   "id": "n-0dba1a5dbd",
   "title": "Labour should be bolder than the Tories with stamp duty on shares – just abolish it",
   "date": "2026-12-09",
