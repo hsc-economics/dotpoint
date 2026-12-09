@@ -2,6 +2,48 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-83677bd9f4",
+  "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+  "date": "2026-12-10",
+  "published": "2026-12-09T21:02:37Z",
+  "outlet": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
+  "desc": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+  "keyFigure": "",
+  "dotpoints": [
+   "mp-cash-rate"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-3149b39b04",
+  "title": "US Federal Reserve raises rates by a quarter of a percentage point",
+  "date": "2026-12-10",
+  "published": "2026-12-09T19:16:10Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-10/federal-reserve-raises-us-interest-rates/107482066",
+  "desc": "An interest rate rise by the US central bank had been widely anticipated amid stubbornly high inflation.",
+  "keyFigure": "",
+  "dotpoints": [
+   "mp-cash-rate"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-5f01f897b4",
+  "title": "Home batteries likely to be targeted over diesel breaks in budget update",
+  "date": "2026-12-10",
+  "published": "2026-12-09T18:00:00Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-10/diesel-credits-or-battery-rebate-where-the-myefo-axe-could-fall/107474240",
+  "desc": "Treasurer Jim Chalmers is flagging billion-dollar savings measures in tomorrow's budget review.",
+  "keyFigure": "",
+  "dotpoints": [
+   "fp-stance"
+  ],
+  "also": []
+ },
+ {
   "id": "n-67029538d0",
   "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’",
   "date": "2026-12-10",
@@ -12,6 +54,34 @@ globalThis.DP_NEWS_ARCHIVE = [
   "keyFigure": "",
   "dotpoints": [
    "glb-protection"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-091e554ecd",
+  "title": "Labor’s latest dire emissions data has been quietly buried. A look at the absurd figures shows why",
+  "date": "2026-12-10",
+  "published": "2026-12-09T14:00:42Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/grogonomics/2026/dec/10/labor-greenhouse-gas-emissions-report-climate-global-heating-coal-australia",
+  "desc": "If emissions reduce at the languid pace they have in the past year, we can kiss goodbye to net zero by 2050 – in fact, we won’t even get there this century",
+  "keyFigure": "",
+  "dotpoints": [
+   "env-targets"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-f1c3b134c7",
+  "title": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
+  "date": "2026-12-09",
+  "published": "2026-12-09T11:06:49Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+  "desc": "Reports say Harp contacted members of central bank’s board days before vote that is expected to raise rates",
+  "keyFigure": "",
+  "dotpoints": [
+   "mp-cash-rate"
   ],
   "also": []
  },
