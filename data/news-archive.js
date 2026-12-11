@@ -2,6 +2,20 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-42d5a2c267",
+  "title": "Myefo was never going to break Australia’s cost of living crisis – but does that mean Jim Chalmers has failed?",
+  "date": "2026-12-11",
+  "published": "2026-12-11T03:52:14Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-inflation-jim-chalmers-mid-year-budget-cost-of-living-australia",
+  "desc": "Friday’s ‘do no harm’ mid-year budget was designed to convince voters Albanese government isn’t to blame for high inflation",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-inflation-measure"
+  ],
+  "also": []
+ },
+ {
   "id": "n-33bbc1f104",
   "title": "Drop in tax income points to economic storm ahead",
   "date": "2026-12-11",
