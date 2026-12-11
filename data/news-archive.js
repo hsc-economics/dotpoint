@@ -2,6 +2,55 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-b08d463b23",
+  "title": "Myefo was long on politics and short on steps to repair the budget. A gas tax would be a good place to start",
+  "date": "2026-12-12",
+  "published": "2026-12-11T14:00:08Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/commentisfree/2026/dec/12/mid-year-budget-myefo-jim-chalmers-albanese-labor-budget-cost-of-living-inflation-savings-tax",
+  "desc": "Jim Chalmers’ mid-year budget is unlikely to move the needle on inflation anytime soon as economists and MPs point to ‘obvious and easy’ savings that were missed",
+  "keyFigure": "",
+  "dotpoints": [
+   "fp-stance",
+   "gov-tax-reform"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-9edda6fc5f",
+  "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+  "date": "2026-12-11",
+  "published": "2026-12-11T10:10:35Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+  "desc": "Global stock markets fall over fears US will continue to raise interest rates",
+  "keyFigure": "",
+  "dotpoints": [
+   "glb-vulnerability"
+  ],
+  "also": [
+   {
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o"
+   }
+  ]
+ },
+ {
+  "id": "n-d86c2447bb",
+  "title": "NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from Jim Chalmers’ Myefo 2026",
+  "date": "2026-12-11",
+  "published": "2026-12-11T05:39:56Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained",
+  "desc": "The treasurer says the midyear economic and fiscal outlook strikes a ‘careful balance’ but critics say cuts should be aimed at big business",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-inflation-measure",
+   "gov-tax-reform"
+  ],
+  "also": []
+ },
+ {
   "id": "n-42d5a2c267",
   "title": "Myefo was never going to break Australia’s cost of living crisis – but does that mean Jim Chalmers has failed?",
   "date": "2026-12-11",
