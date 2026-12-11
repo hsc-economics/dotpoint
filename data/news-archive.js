@@ -2,6 +2,106 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-33bbc1f104",
+  "title": "Drop in tax income points to economic storm ahead",
+  "date": "2026-12-11",
+  "published": "2026-12-11T01:27:57Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-11/thunderclap-of-tax-downgrades-heralds-economic-storm-ahead/107488406",
+  "desc": "The federal government has stopped short of dramatic spending cuts in its mid-year budget update as economic forecasts suggest challenging times ahead.",
+  "keyFigure": "",
+  "dotpoints": [
+   "gov-tax-reform"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-005632c6e9",
+  "title": "The government’s budget savings are modest. It could have done more",
+  "date": "2026-12-11",
+  "published": "2026-12-11T01:15:50Z",
+  "outlet": "The Conversation",
+  "url": "https://theconversation.com/the-governments-budget-savings-are-modest-it-could-have-done-more-298714",
+  "desc": "At this stage of the economic cycle, it’s reasonable to expect the budget to be in surplus.",
+  "keyFigure": "",
+  "dotpoints": [
+   "fp-stance"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-44389d9964",
+  "title": "Jim Chalmers announces Myefo budget cuts to infrastructure, NDIS and home battery programs as part of $13bn in savings",
+  "date": "2026-12-11",
+  "published": "2026-12-10T23:25:37Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
+  "desc": "Treasurer says fighting inflation is ‘primary focus’ as he unveils austere midyear budget that prioritises cuts over additional cost of living assistance",
+  "keyFigure": "$13bn",
+  "dotpoints": [
+   "fp-stance"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-516a46f405",
+  "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
+  "date": "2026-12-11",
+  "published": "2026-12-10T23:21:48Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
+  "desc": "Chancellor says he is confident of beating growth forecasts but there will be no more money for Whitehall departments",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-inflation-measure",
+   "hh-min-wage"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-3a4e537fba",
+  "title": "Higher taxes, NDIS freeze drive 'responsible' mid-year budget",
+  "date": "2026-12-11",
+  "published": "2026-12-10T21:30:23Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-11/mid-year-budget-contains-spending-cuts-ahead-of-hard-times/107485244",
+  "desc": "Treasurer Jim Chalmers and Finance Minister Katy Gallagher have delivered the mid-year budget update in Canberra.",
+  "keyFigure": "",
+  "dotpoints": [
+   "fp-stance",
+   "gov-tax-reform"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-86575d25dc",
+  "title": "How China cracked the 'quasi cartel' of the world's most powerful chips",
+  "date": "2026-12-11",
+  "published": "2026-12-10T18:46:02Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-11/how-chinese-buyers-obtain-american-chips/107478614",
+  "desc": "Two analysts explain how the chip smuggling trade works and why China is willing to go to extreme lengths to get its hands on America's most advanced technology.",
+  "keyFigure": "",
+  "dotpoints": [
+   "mkt-power-abuse"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-696383983e",
+  "title": "Modest recovery in UK housing market expected in 2027",
+  "date": "2026-12-10",
+  "published": "2026-12-10T10:34:45Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/10/uk-housing-market-2027-house-prices-energy-mortgage-costs-nationwide",
+  "desc": "Nationwide predicts average house prices will rise by 1% as higher energy and mortgage costs dampen demand",
+  "keyFigure": "1%",
+  "dotpoints": [
+   "fin-housing"
+  ],
+  "also": []
+ },
+ {
   "id": "n-862e0f50f3",
   "title": "Albanese cannot escape gas tax pressure as Labor MP breaks ranks",
   "date": "2026-12-10",
