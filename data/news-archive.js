@@ -2,6 +2,20 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-b7109ec561",
+  "title": "Commonwealth Bank says issue with app, internet banking is 'resolved'",
+  "date": "2026-12-12",
+  "published": "2026-12-12T07:52:58Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094",
+  "desc": "CBA says the issue that blocked some customers from accessing their online banking has been resolved and was a technical issue — not a cyber incident.",
+  "keyFigure": "",
+  "dotpoints": [
+   "fin-role"
+  ],
+  "also": []
+ },
+ {
   "id": "n-b08d463b23",
   "title": "Myefo was long on politics and short on steps to repair the budget. A gas tax would be a good place to start",
   "date": "2026-12-12",
