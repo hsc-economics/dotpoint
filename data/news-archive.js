@@ -2,6 +2,39 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-0358887cfb",
+  "title": "Belgian prime minister resigns after failure to agree cost-cutting budget",
+  "date": "2026-12-13",
+  "published": "2026-12-12T18:38:29Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+  "desc": "Bart De Wever’s five-party coalition was unable to reach a deal on austerity savings",
+  "keyFigure": "",
+  "dotpoints": [
+   "fp-stance"
+  ],
+  "also": [
+   {
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o"
+   }
+  ]
+ },
+ {
+  "id": "n-9ca54d68d6",
+  "title": "Britons keep gambling over their mortgages. They need help to get better odds",
+  "date": "2026-12-13",
+  "published": "2026-12-12T16:00:38Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england",
+  "desc": "Only joint action from the government and Bank of England can ease the squeeze of variable rate finance",
+  "keyFigure": "",
+  "dotpoints": [
+   "fin-housing"
+  ],
+  "also": []
+ },
+ {
   "id": "n-b7109ec561",
   "title": "Commonwealth Bank says issue with app, internet banking is 'resolved'",
   "date": "2026-12-12",
