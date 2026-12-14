@@ -2,6 +2,20 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-e1246d19df",
+  "title": "As Xi and Trump prepare to meet again, China’s exports to the world are up 30%. Here’s why",
+  "date": "2026-12-15",
+  "published": "2026-12-14T18:49:11Z",
+  "outlet": "The Conversation",
+  "url": "https://theconversation.com/as-xi-and-trump-prepare-to-meet-again-chinas-exports-to-the-world-are-up-30-heres-why-298724",
+  "desc": "The world’s growing dependence on Chinese manufacturing matters well beyond the United States.",
+  "keyFigure": "30%",
+  "dotpoints": [
+   "int-trade"
+  ],
+  "also": []
+ },
+ {
   "id": "n-834bf74886",
   "title": "Bank of England expected to raise interest rates for second month in row",
   "date": "2026-12-14",
