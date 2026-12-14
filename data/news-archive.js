@@ -2,6 +2,21 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-834bf74886",
+  "title": "Bank of England expected to raise interest rates for second month in row",
+  "date": "2026-12-14",
+  "published": "2026-12-13T15:00:07Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
+  "desc": "Decision amid concerns about entrenched inflation comes as households also face steep rise in energy bills",
+  "keyFigure": "",
+  "dotpoints": [
+   "mp-cash-rate",
+   "fin-role"
+  ],
+  "also": []
+ },
+ {
   "id": "n-0358887cfb",
   "title": "Belgian prime minister resigns after failure to agree cost-cutting budget",
   "date": "2026-12-13",
