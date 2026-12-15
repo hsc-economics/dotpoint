@@ -2,6 +2,21 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-7442cb9132",
+  "title": "Apprentice bakers and butchers face wage subsidy cuts",
+  "date": "2026-12-15",
+  "published": "2026-12-14T23:50:53Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-15/apprentice-bakers-butchers-cooks-age-subsidy-cut-hospitality-/107500488",
+  "desc": "The federal government is removing bakers, butchers and cooks from the list of apprenticeships eligible for wage subsidies.",
+  "keyFigure": "",
+  "dotpoints": [
+   "hh-min-wage",
+   "mkt-gov-intervention"
+  ],
+  "also": []
+ },
+ {
   "id": "n-e1246d19df",
   "title": "As Xi and Trump prepare to meet again, China’s exports to the world are up 30%. Here’s why",
   "date": "2026-12-15",
