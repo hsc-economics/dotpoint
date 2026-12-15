@@ -2,6 +2,63 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-92e179eadc",
+  "title": "Perth and Brisbane house prices plummet beyond Australia-wide decline as downturn accelerates, data shows",
+  "date": "2026-12-16",
+  "published": "2026-12-15T13:01:08Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/2026/dec/16/perth-and-brisbane-house-prices-plummet-beyond-australia-wide-decline-as-downturn-accelerates-data-shows",
+  "desc": "Cotality analysis shows capital cities with highest growth in 2025 most affected by combination of interest rate rises and property tax changes",
+  "keyFigure": "",
+  "dotpoints": [
+   "fin-housing"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-e2df73d664",
+  "title": "Australia's housing market takes $500 billion hit as prices tumble",
+  "date": "2026-12-16",
+  "published": "2026-12-15T13:00:41Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826",
+  "desc": "The total value of residential real estate fell from $12.2 trillion to $11.7 trillion in the year to November, according to Cotality data.",
+  "keyFigure": "$500 billion",
+  "dotpoints": [
+   "fin-housing"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-dc3104116b",
+  "title": "Victorian Greens vow to be ‘people’s opposition’ as they celebrate eclipsing Labor at home of union movement",
+  "date": "2026-12-15",
+  "published": "2026-12-15T09:21:28Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/2026/dec/15/victorian-greens-vow-to-be-peoples-opposition-as-they-celebrate-eclipsing-labor-at-home-of-labour-movement",
+  "desc": "New opposition leader Ellen Sandell tells hundreds gathered at Trades Hall the Liberal government has shown its ‘true colours’ already",
+  "keyFigure": "",
+  "dotpoints": [
+   "lm-safety-net"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-f25c52d81c",
+  "title": "UK wage growth grinds to halt and unemployment rises",
+  "date": "2026-12-15",
+  "published": "2026-12-15T08:24:26Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
+  "desc": "Data comes in week Bank of England is expected to raise interest rates to combat rising inflation",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-unemployment-rate",
+   "hh-min-wage"
+  ],
+  "also": []
+ },
+ {
   "id": "n-7442cb9132",
   "title": "Apprentice bakers and butchers face wage subsidy cuts",
   "date": "2026-12-15",
