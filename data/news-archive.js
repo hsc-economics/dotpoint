@@ -2,6 +2,35 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-df471f10f1",
+  "title": "BT takeover of TalkTalk cleared by Lisa Nandy despite competition watchdog concerns",
+  "date": "2026-12-16",
+  "published": "2026-12-16T08:31:18Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/16/bt-takeover-talktalk-cleared-lisa-nandy",
+  "desc": "Culture secretary says risk to lives and economy ‘too serious to ignore’ amid fears broadband provider could collapse",
+  "keyFigure": "",
+  "dotpoints": [
+   "mkt-power-abuse",
+   "micro-competition"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-462b49e15e",
+  "title": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
+  "date": "2026-12-16",
+  "published": "2026-12-16T08:27:48Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+  "desc": "Latest CPI figure comes before Bank of England officials meet to decide whether to raise interest rates",
+  "keyFigure": "3.6%",
+  "dotpoints": [
+   "iss-inflation-measure"
+  ],
+  "also": []
+ },
+ {
   "id": "n-0fdd52f8e2",
   "title": "Should the government have tightened means testing in the mid-year budget? Maybe not",
   "date": "2026-12-16",
