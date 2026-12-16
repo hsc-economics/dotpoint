@@ -2,6 +2,49 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-0fdd52f8e2",
+  "title": "Should the government have tightened means testing in the mid-year budget? Maybe not",
+  "date": "2026-12-16",
+  "published": "2026-12-16T01:39:24Z",
+  "outlet": "The Conversation",
+  "url": "https://theconversation.com/should-the-government-have-tightened-means-testing-in-the-mid-year-budget-maybe-not-298872",
+  "desc": "Means testing can actually work more like a tax hike.",
+  "keyFigure": "",
+  "dotpoints": [
+   "fp-stance"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-5e287373e1",
+  "title": "'Conflict of interest' questions hang over Trump's new trade deal",
+  "date": "2026-12-16",
+  "published": "2026-12-16T00:48:35Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-16/vietnam-us-trade-deal-follows-trump-tower-hanoi-approval/107501424",
+  "desc": "Vietnamese authorities confirm they approved a Trump Tower on Friday, local time, just before the country's president flew to the G20 summit in the United States.",
+  "keyFigure": "",
+  "dotpoints": [
+   "int-trade"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-31057f7381",
+  "title": "Credit union closes as members' savings returned",
+  "date": "2026-12-16",
+  "published": "2026-12-15T20:12:06Z",
+  "outlet": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c6d913j8y0vdo",
+  "desc": "Nearly 400 members will have money returned after Medway Credit Union stopped trading.",
+  "keyFigure": "",
+  "dotpoints": [
+   "fin-role",
+   "lm-safety-net"
+  ],
+  "also": []
+ },
+ {
   "id": "n-92e179eadc",
   "title": "Perth and Brisbane house prices plummet beyond Australia-wide decline as downturn accelerates, data shows",
   "date": "2026-12-16",
