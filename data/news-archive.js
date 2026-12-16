@@ -31,6 +31,20 @@ globalThis.DP_NEWS_ARCHIVE = [
   "also": []
  },
  {
+  "id": "n-752a3756ce",
+  "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+  "date": "2026-12-16",
+  "published": "2026-12-16T07:38:40Z",
+  "outlet": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do",
+  "desc": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
+  "keyFigure": "",
+  "dotpoints": [
+   "glb-vulnerability"
+  ],
+  "also": []
+ },
+ {
   "id": "n-0fdd52f8e2",
   "title": "Should the government have tightened means testing in the mid-year budget? Maybe not",
   "date": "2026-12-16",
