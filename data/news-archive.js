@@ -2,6 +2,34 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-7f36139c32",
+  "title": "Unemployment declines slightly to 4.8pc in November as part-time jobs increase",
+  "date": "2026-12-17",
+  "published": "2026-12-17T00:49:42Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572",
+  "desc": "Australia's unemployment rate has declined slightly to 4.8 per cent in November from 4.9 per cent in October, in seasonally adjusted terms.",
+  "keyFigure": "4.8%",
+  "dotpoints": [
+   "iss-unemployment-rate"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-0502493928",
+  "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
+  "date": "2026-12-17",
+  "published": "2026-12-17T00:36:27Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
+  "desc": "Australian Bureau of Statistics figures offer hope labour market has stabilised heading into the new year",
+  "keyFigure": "4.8%",
+  "dotpoints": [
+   "iss-unemployment-rate"
+  ],
+  "also": []
+ },
+ {
   "id": "n-df471f10f1",
   "title": "BT takeover of TalkTalk cleared by Lisa Nandy despite competition watchdog concerns",
   "date": "2026-12-16",
