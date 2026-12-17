@@ -2,6 +2,20 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-b8db273023",
+  "title": "SA students renovate housing trust property to learn trade skills",
+  "date": "2026-12-17",
+  "published": "2026-12-17T04:39:28Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-17/whyalla-students-constructing-house/107510076",
+  "desc": "Year 11 students in Whyalla renovate a property for the SA Housing Trust, learning trades in the process.",
+  "keyFigure": "",
+  "dotpoints": [
+   "fin-housing"
+  ],
+  "also": []
+ },
+ {
   "id": "n-7f36139c32",
   "title": "Unemployment declines slightly to 4.8pc in November as part-time jobs increase",
   "date": "2026-12-17",
@@ -26,6 +40,20 @@ globalThis.DP_NEWS_ARCHIVE = [
   "keyFigure": "4.8%",
   "dotpoints": [
    "iss-unemployment-rate"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-5ca8c353d1",
+  "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+  "date": "2026-12-17",
+  "published": "2026-12-17T00:01:02Z",
+  "outlet": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo",
+  "desc": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
+  "keyFigure": "",
+  "dotpoints": [
+   "glb-protection"
   ],
   "also": []
  },
