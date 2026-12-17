@@ -2,6 +2,35 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-bacf586bbc",
+  "title": "The 'demoralising' reality of Australia's competitive jobs market",
+  "date": "2026-12-18",
+  "published": "2026-12-17T18:00:00Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-18/unemployed-australians-jobless-stories/107498232",
+  "desc": "What is it like to be unemployed right now?",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-unemployment-rate"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-4010a9edc5",
+  "title": "Bank of England leaves interest rates on hold at 4%",
+  "date": "2026-12-18",
+  "published": "2026-12-17T16:19:44Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+  "desc": "MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy",
+  "keyFigure": "4%",
+  "dotpoints": [
+   "mp-cash-rate",
+   "fin-role"
+  ],
+  "also": []
+ },
+ {
   "id": "n-b8db273023",
   "title": "SA students renovate housing trust property to learn trade skills",
   "date": "2026-12-17",
