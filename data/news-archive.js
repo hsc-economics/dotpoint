@@ -2,6 +2,21 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-b3942bf524",
+  "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+  "date": "2026-12-18",
+  "published": "2026-12-18T12:20:42Z",
+  "outlet": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
+  "desc": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+  "keyFigure": "",
+  "dotpoints": [
+   "mkt-power-abuse",
+   "mkt-gov-intervention"
+  ],
+  "also": []
+ },
+ {
   "id": "n-ff254f0b43",
   "title": "Plenty to cheer for climate in 10-year plan but key questions left unanswered",
   "date": "2026-12-18",
