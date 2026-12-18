@@ -2,6 +2,20 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-ff254f0b43",
+  "title": "Plenty to cheer for climate in 10-year plan but key questions left unanswered",
+  "date": "2026-12-18",
+  "published": "2026-12-18T06:00:04Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature",
+  "desc": "Plans on energy and low-carbon housing are welcome but there is little mention of net zero or nature",
+  "keyFigure": "",
+  "dotpoints": [
+   "env-targets"
+  ],
+  "also": []
+ },
+ {
   "id": "n-bacf586bbc",
   "title": "The 'demoralising' reality of Australia's competitive jobs market",
   "date": "2026-12-18",
@@ -171,6 +185,25 @@ globalThis.DP_NEWS_ARCHIVE = [
    "lm-safety-net"
   ],
   "also": []
+ },
+ {
+  "id": "n-c4ee16bf2a",
+  "title": "The Guardian view on Andy Burnham’s 10-year plan: taking back control of the cost of living",
+  "date": "2026-12-16",
+  "published": "2026-12-15T18:30:09Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-andy-burnhams-10-year-plan-taking-back-control-of-the-cost-of-living",
+  "desc": "Since the pandemic, water and energy bills have risen nearly twice as fast as wages.",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-inflation-measure"
+  ],
+  "also": [
+   {
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o"
+   }
+  ]
  },
  {
   "id": "n-92e179eadc",
