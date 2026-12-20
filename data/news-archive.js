@@ -2,6 +2,49 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-8250fe85da",
+  "title": "Government takes $500 from man's bank account to pay someone else's fine",
+  "date": "2026-12-21",
+  "published": "2026-12-20T21:11:22Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-21/wa-govt-takes-record-amount-from-bank-accounts-for-unpaid-fines/107513824",
+  "desc": "The WA government seizes $2.3 million people's bank accounts without their permission for unpaid fines — more than double the amount taken in the previous year.",
+  "keyFigure": "$500",
+  "dotpoints": [
+   "fin-role"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-063c647aa5",
+  "title": "Extra emissions approved for NT gas hub despite concerns over carcinogens",
+  "date": "2026-12-21",
+  "published": "2026-12-20T20:34:05Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-21/santos-darwin-lng-foi-shows-nt-epa-pollution-concerns/107506804",
+  "desc": "FOI documents show the Northern Territory's environmental regulator repeatedly raised concerns about a carcinogenic chemical pumping out of Santos's gas export hub on Darwin Harbour — before ultimately approving…",
+  "keyFigure": "",
+  "dotpoints": [
+   "env-targets"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-1a3c069121",
+  "title": "NZ bank's climate risk policy holds a warning for Australian home owners",
+  "date": "2026-12-21",
+  "published": "2026-12-20T18:00:00Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-21/westpac-nz-anounces-climate-risk-lending-information/107483976",
+  "desc": "As the realities of climate change sink in for some Australians through higher home insurance premiums, experts say Westpac NZ's announcement is a sign of other ways climate risk is impacting the property market.",
+  "keyFigure": "",
+  "dotpoints": [
+   "env-targets",
+   "fin-role"
+  ],
+  "also": []
+ },
+ {
   "id": "n-b3942bf524",
   "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
   "date": "2026-12-18",
