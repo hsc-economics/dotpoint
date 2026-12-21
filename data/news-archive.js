@@ -2,6 +2,35 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-205f663dda",
+  "title": "China vows measures against US laws to restrict AI chip exports",
+  "date": "2026-12-22",
+  "published": "2026-12-21T15:54:41Z",
+  "outlet": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+  "desc": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+  "keyFigure": "",
+  "dotpoints": [
+   "int-trade"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-06bfe3792b",
+  "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+  "date": "2026-12-22",
+  "published": "2026-12-21T15:07:24Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+  "desc": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals",
+  "keyFigure": "",
+  "dotpoints": [
+   "glb-protection",
+   "int-trade"
+  ],
+  "also": []
+ },
+ {
   "id": "n-90fbeee20f",
   "title": "Government bows to pressure on apprenticeship subsidy for cooks, butchers",
   "date": "2026-12-21",
