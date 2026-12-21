@@ -13,7 +13,12 @@ globalThis.DP_NEWS_ARCHIVE = [
   "dotpoints": [
    "int-trade"
   ],
-  "also": []
+  "also": [
+   {
+    "outlet": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-22/china-nvidia-us-ai-chips-house-senate-laws/107526340"
+   }
+  ]
  },
  {
   "id": "n-06bfe3792b",
