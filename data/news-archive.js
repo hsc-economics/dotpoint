@@ -2,6 +2,20 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-90fbeee20f",
+  "title": "Government bows to pressure on apprenticeship subsidy for cooks, butchers",
+  "date": "2026-12-21",
+  "published": "2026-12-21T02:57:55Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-21/apprenticeship-wage-subsidy-bakers-butchers-cooks-/107523894",
+  "desc": "The federal government is bowing to pressure over a planned overhaul of its apprenticeship wage subsidy scheme.",
+  "keyFigure": "",
+  "dotpoints": [
+   "mkt-gov-intervention"
+  ],
+  "also": []
+ },
+ {
   "id": "n-8250fe85da",
   "title": "Government takes $500 from man's bank account to pay someone else's fine",
   "date": "2026-12-21",
