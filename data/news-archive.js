@@ -2,6 +2,20 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-a9562e3ead",
+  "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
+  "date": "2026-12-23",
+  "published": "2026-12-22T15:00:06Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+  "desc": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people",
+  "keyFigure": "",
+  "dotpoints": [
+   "int-trade"
+  ],
+  "also": []
+ },
+ {
   "id": "n-10d1e125a1",
   "title": "UK borrows less than expected in November as debt interest rates fall",
   "date": "2026-12-22",
@@ -19,6 +33,20 @@ globalThis.DP_NEWS_ARCHIVE = [
     "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o"
    }
   ]
+ },
+ {
+  "id": "n-e596376480",
+  "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+  "date": "2026-12-22",
+  "published": "2026-12-22T03:30:59Z",
+  "outlet": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o",
+  "desc": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+  "keyFigure": "$13 billion",
+  "dotpoints": [
+   "fin-role"
+  ],
+  "also": []
  },
  {
   "id": "n-40c48077c9",
