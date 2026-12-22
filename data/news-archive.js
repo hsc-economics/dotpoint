@@ -2,6 +2,20 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-40c48077c9",
+  "title": "The sand pile central to ending China's rare earths monopoly",
+  "date": "2026-12-22",
+  "published": "2026-12-21T21:59:37Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-22/first-australian-rare-earths-refinery-illuka-resources-wa/107516768",
+  "desc": "As global demand for rare earths grows, Australia is positioning itself as a key player in efforts to reduce China's dominance over supplies critical to electric vehicles, defence and renewable energy.",
+  "keyFigure": "",
+  "dotpoints": [
+   "micro-competition"
+  ],
+  "also": []
+ },
+ {
   "id": "n-205f663dda",
   "title": "China vows measures against US laws to restrict AI chip exports",
   "date": "2026-12-22",
@@ -17,6 +31,10 @@ globalThis.DP_NEWS_ARCHIVE = [
    {
     "outlet": "ABC News",
     "url": "https://www.abc.net.au/news/2026-12-22/china-nvidia-us-ai-chips-house-senate-laws/107526340"
+   },
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
    }
   ]
  },
