@@ -2,6 +2,25 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-10d1e125a1",
+  "title": "UK borrows less than expected in November as debt interest rates fall",
+  "date": "2026-12-22",
+  "published": "2026-12-22T08:05:14Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+  "desc": "ONS reports figure of £8.7bn for last month, much lower than £10.2bn forecast by City economists",
+  "keyFigure": "£8.7bn",
+  "dotpoints": [
+   "mp-cash-rate"
+  ],
+  "also": [
+   {
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o"
+   }
+  ]
+ },
+ {
   "id": "n-40c48077c9",
   "title": "The sand pile central to ending China's rare earths monopoly",
   "date": "2026-12-22",
