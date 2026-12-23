@@ -2,6 +2,39 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-8945cd791f",
+  "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+  "date": "2026-12-24",
+  "published": "2026-12-23T14:22:17Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+  "desc": "Brent crude slips 3.6% on Wednesday morning to $90.51 a barrel, bringing five-day run of rising prices to end",
+  "keyFigure": "3.6%",
+  "dotpoints": [
+   "glb-vulnerability"
+  ],
+  "also": [
+   {
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+   }
+  ]
+ },
+ {
+  "id": "n-15041f9069",
+  "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
+  "date": "2026-12-23",
+  "published": "2026-12-23T11:00:31Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+  "desc": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-unemployment-rate"
+  ],
+  "also": []
+ },
+ {
   "id": "n-db0cc24449",
   "title": "Why TV prices are beating inflation",
   "date": "2026-12-23",
@@ -69,7 +102,12 @@ globalThis.DP_NEWS_ARCHIVE = [
   "dotpoints": [
    "int-trade"
   ],
-  "also": []
+  "also": [
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+   }
+  ]
  },
  {
   "id": "n-10d1e125a1",
