@@ -2,6 +2,34 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-3609e266ff",
+  "title": "Pensioners say they 'don't stand a chance' to get ahead of mortgage",
+  "date": "2026-12-23",
+  "published": "2026-12-22T19:31:26Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-23/couple-on-pension-call-for-changes-to-homestart-scheme/107521170",
+  "desc": "A pensioner couple who bought a home through the SA government's HomeStart program are calling for changes to the scheme, which they say has locked them into paying above-market interest rates.",
+  "keyFigure": "",
+  "dotpoints": [
+   "fin-housing"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-81c8669728",
+  "title": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism",
+  "date": "2026-12-23",
+  "published": "2026-12-22T18:25:10Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
+  "desc": "The far-right president promised Argentina would be the freest country in the world.",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-growth-real-gdp"
+  ],
+  "also": []
+ },
+ {
   "id": "n-a9562e3ead",
   "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
   "date": "2026-12-23",
