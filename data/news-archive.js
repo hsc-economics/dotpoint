@@ -2,6 +2,20 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-db0cc24449",
+  "title": "Why TV prices are beating inflation",
+  "date": "2026-12-23",
+  "published": "2026-12-23T00:01:37Z",
+  "outlet": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
+  "desc": "When most things are getting more expensive, televisions have become better value.",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-inflation-measure"
+  ],
+  "also": []
+ },
+ {
   "id": "n-3609e266ff",
   "title": "Pensioners say they 'don't stand a chance' to get ahead of mortgage",
   "date": "2026-12-23",
@@ -37,6 +51,20 @@ globalThis.DP_NEWS_ARCHIVE = [
   "outlet": "The Guardian",
   "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
   "desc": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people",
+  "keyFigure": "",
+  "dotpoints": [
+   "int-trade"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-94ac4f93b6",
+  "title": "China and EU criticise US move to restrict AI chip exports",
+  "date": "2026-12-23",
+  "published": "2026-12-22T14:38:28Z",
+  "outlet": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+  "desc": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
   "keyFigure": "",
   "dotpoints": [
    "int-trade"
