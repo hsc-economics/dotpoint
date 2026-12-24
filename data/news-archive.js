@@ -2,6 +2,48 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-305864888c",
+  "title": "Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages",
+  "date": "2026-12-24",
+  "published": "2026-12-24T06:17:25Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/2026/dec/24/anthony-albanese-and-angus-taylor-acknowledge-cost-of-living-pressures-in-christmas-messages",
+  "desc": "Prime minister also thanks emergency services, military, healthcare and charity workers",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-inflation-measure"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-cdd0c91531",
+  "title": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
+  "date": "2026-12-24",
+  "published": "2026-12-24T06:00:53Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
+  "desc": "Inflation expected to outpace wage growth in 2027, adding to pressure on Andy Burnham to ease cost of living",
+  "keyFigure": "",
+  "dotpoints": [
+   "hh-min-wage"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-2effabe1a0",
+  "title": "Donald Trump to decide if Australian lamb should have higher tariffs",
+  "date": "2026-12-24",
+  "published": "2026-12-24T02:12:45Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-24/us-trade-panel-recommends-increasing-tariffs-on-australian-lamb/107534178",
+  "desc": "The Australian lamb industry is pondering the repercussions of a possible hike in tariffs on product exported to the US, with the US president set to have the final say.",
+  "keyFigure": "",
+  "dotpoints": [
+   "glb-protection"
+  ],
+  "also": []
+ },
+ {
   "id": "n-8945cd791f",
   "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
   "date": "2026-12-24",
