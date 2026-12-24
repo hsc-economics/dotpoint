@@ -2,6 +2,54 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-4d86d8288f",
+  "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+  "date": "2026-12-25",
+  "published": "2026-12-24T15:28:06Z",
+  "outlet": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+  "desc": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+  "keyFigure": "£30bn",
+  "dotpoints": [
+   "mkt-power-abuse",
+   "fin-role"
+  ],
+  "also": [
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse"
+   }
+  ]
+ },
+ {
+  "id": "n-7ee4dc9226",
+  "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
+  "date": "2026-12-25",
+  "published": "2026-12-24T14:00:26Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
+  "desc": "As property prices in Australia’s capital cities and elsewhere dropping, there are key questions prospective home buyers, current owners and renters alike want answered",
+  "keyFigure": "",
+  "dotpoints": [
+   "fin-housing"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-d7fd03b18e",
+  "title": "Trump administration to scrap rules around preventing methane emissions",
+  "date": "2026-12-25",
+  "published": "2026-12-24T13:00:25Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+  "desc": "EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration",
+  "keyFigure": "",
+  "dotpoints": [
+   "env-targets"
+  ],
+  "also": []
+ },
+ {
   "id": "n-305864888c",
   "title": "Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages",
   "date": "2026-12-24",
