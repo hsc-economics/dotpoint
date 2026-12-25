@@ -2,6 +2,20 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-d42a1d292f",
+  "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+  "date": "2026-12-25",
+  "published": "2026-12-25T08:00:47Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+  "desc": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert",
+  "keyFigure": "£27bn",
+  "dotpoints": [
+   "gov-tax-reform"
+  ],
+  "also": []
+ },
+ {
   "id": "n-4d86d8288f",
   "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
   "date": "2026-12-25",
