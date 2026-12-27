@@ -2,6 +2,34 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-93e9c341a7",
+  "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+  "date": "2026-12-28",
+  "published": "2026-12-27T22:57:46Z",
+  "outlet": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+  "desc": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+  "keyFigure": "",
+  "dotpoints": [
+   "int-trade"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-e471814ee8",
+  "title": "Five rate hikes, AI and a fuel supply crisis: the economic year that was",
+  "date": "2026-12-28",
+  "published": "2026-12-27T19:00:19Z",
+  "outlet": "ABC News",
+  "url": "https://www.abc.net.au/news/2026-12-28/inflation-interest-rates-and-ai-generated-familiar-looking-force/107463410",
+  "desc": "From rogue AI hacks to the global impact of a narrow shipping route in the Middle East, few could have predicted the events of 2026.",
+  "keyFigure": "",
+  "dotpoints": [
+   "mp-cash-rate"
+  ],
+  "also": []
+ },
+ {
   "id": "n-d42a1d292f",
   "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
   "date": "2026-12-25",
