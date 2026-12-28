@@ -2,6 +2,20 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-35f0fdda3a",
+  "title": "The year in Australian politics: one moment made sure inflation would drive Labor to distraction",
+  "date": "2026-12-29",
+  "published": "2026-12-28T14:00:22Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/2026/dec/29/australian-politics-wrapped-inflation-drove-labor-to-distraction",
+  "desc": "US strikes on Iran in February triggered bruising economic fallout for Anthony Albanese, as One Nation and Coalition end year galvanised by wins in Victoria",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-inflation-measure"
+  ],
+  "also": []
+ },
+ {
   "id": "n-eb8adc93e3",
   "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
   "date": "2026-12-28",
