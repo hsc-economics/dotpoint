@@ -16,6 +16,20 @@ globalThis.DP_NEWS_ARCHIVE = [
   "also": []
  },
  {
+  "id": "n-3511cb7721",
+  "title": "Queensland union boss calls for fresh Labor team, adding to pressure on Steven Miles",
+  "date": "2026-12-29",
+  "published": "2026-12-28T14:00:21Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/2026/dec/29/queensland-union-pressures-labor-leadership-team-steven-miles",
+  "desc": "Exclusive : Queensland Council of Unions general secretary, Jacqueline King, says state Labor needs ‘renewal’ ahead of 2028 election",
+  "keyFigure": "",
+  "dotpoints": [
+   "lm-safety-net"
+  ],
+  "also": []
+ },
+ {
   "id": "n-eb8adc93e3",
   "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
   "date": "2026-12-28",
