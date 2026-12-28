@@ -2,6 +2,20 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-eb8adc93e3",
+  "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
+  "date": "2026-12-28",
+  "published": "2026-12-28T00:01:05Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+  "desc": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-inflation-measure"
+  ],
+  "also": []
+ },
+ {
   "id": "n-93e9c341a7",
   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
   "date": "2026-12-28",
