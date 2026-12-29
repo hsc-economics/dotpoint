@@ -27,7 +27,12 @@ globalThis.DP_NEWS_ARCHIVE = [
   "dotpoints": [
    "lm-safety-net"
   ],
-  "also": []
+  "also": [
+   {
+    "outlet": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-29/union-boss-calls-for-labor-opposition-renewal/107542828"
+   }
+  ]
  },
  {
   "id": "n-eb8adc93e3",
