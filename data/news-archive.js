@@ -2,6 +2,20 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-c57244ab94",
+  "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+  "date": "2026-12-29",
+  "published": "2026-12-29T11:00:50Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+  "desc": "Economic data from 2026 shows why the US economy has felt unstable for many during a rollercoaster year",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-inflation-measure"
+  ],
+  "also": []
+ },
+ {
   "id": "n-35f0fdda3a",
   "title": "The year in Australian politics: one moment made sure inflation would drive Labor to distraction",
   "date": "2026-12-29",
