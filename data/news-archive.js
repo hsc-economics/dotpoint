@@ -103,7 +103,12 @@ globalThis.DP_NEWS_ARCHIVE = [
   "dotpoints": [
    "mp-cash-rate"
   ],
-  "also": []
+  "also": [
+   {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war"
+   }
+  ]
  },
  {
   "id": "n-d42a1d292f",
