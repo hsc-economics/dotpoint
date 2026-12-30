@@ -2,6 +2,21 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-73540578e0",
+  "title": "How climate change is complicating lending to some of the world’s poorest",
+  "date": "2026-12-30",
+  "published": "2026-12-29T18:37:59Z",
+  "outlet": "The Conversation",
+  "url": "https://theconversation.com/how-climate-change-is-complicating-lending-to-some-of-the-worlds-poorest-294563",
+  "desc": "Millions of people around the world rely on small loans issued by microfinance institutions.",
+  "keyFigure": "",
+  "dotpoints": [
+   "env-targets",
+   "fin-role"
+  ],
+  "also": []
+ },
+ {
   "id": "n-c57244ab94",
   "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
   "date": "2026-12-29",
