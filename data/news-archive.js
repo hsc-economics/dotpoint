@@ -2,6 +2,20 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-8a55c6ddf1",
+  "title": "US housing market is in a slump – and next year might not be much better",
+  "date": "2026-12-31",
+  "published": "2026-12-31T11:00:48Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
+  "desc": "‘Toxic combination’ of high mortgage rates, high house prices and weak sales have caused pain – will the new Congress act?",
+  "keyFigure": "",
+  "dotpoints": [
+   "fin-housing"
+  ],
+  "also": []
+ },
+ {
   "id": "n-5a7d83ea3b",
   "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
   "date": "2026-12-31",
