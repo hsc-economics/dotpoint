@@ -2,6 +2,21 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-5a7d83ea3b",
+  "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+  "date": "2026-12-31",
+  "published": "2026-12-30T21:20:02Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+  "desc": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises",
+  "keyFigure": "",
+  "dotpoints": [
+   "mp-cash-rate",
+   "iss-inflation-measure"
+  ],
+  "also": []
+ },
+ {
   "id": "n-73540578e0",
   "title": "How climate change is complicating lending to some of the world’s poorest",
   "date": "2026-12-30",
