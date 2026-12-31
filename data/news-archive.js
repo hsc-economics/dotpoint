@@ -2,6 +2,20 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-c2b0ad0749",
+  "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+  "date": "2027-01-01",
+  "published": "2026-12-31T17:05:15Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+  "desc": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides",
+  "keyFigure": "45%",
+  "dotpoints": [
+   "glb-vulnerability"
+  ],
+  "also": []
+ },
+ {
   "id": "n-8a55c6ddf1",
   "title": "US housing market is in a slump – and next year might not be much better",
   "date": "2026-12-31",
