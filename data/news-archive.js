@@ -2,6 +2,21 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-fbce25e4fa",
+  "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+  "date": "2027-01-01",
+  "published": "2027-01-01T08:00:13Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+  "desc": "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steel",
+  "keyFigure": "",
+  "dotpoints": [
+   "glb-protection",
+   "int-trade"
+  ],
+  "also": []
+ },
+ {
   "id": "n-9b5a1a8e0d",
   "title": "Energy bills rise for millions as new price cap kicks in",
   "date": "2027-01-01",
@@ -60,7 +75,12 @@ globalThis.DP_NEWS_ARCHIVE = [
   "dotpoints": [
    "glb-vulnerability"
   ],
-  "also": []
+  "also": [
+   {
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o"
+   }
+  ]
  },
  {
   "id": "n-8a55c6ddf1",
