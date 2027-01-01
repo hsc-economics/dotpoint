@@ -2,6 +2,53 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-9b5a1a8e0d",
+  "title": "Energy bills rise for millions as new price cap kicks in",
+  "date": "2027-01-01",
+  "published": "2027-01-01T00:03:35Z",
+  "outlet": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+  "desc": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+  "keyFigure": "26%",
+  "dotpoints": [
+   "mkt-gov-intervention"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-9e69d61f50",
+  "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+  "date": "2027-01-01",
+  "published": "2026-12-31T23:30:03Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+  "desc": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise",
+  "keyFigure": "",
+  "dotpoints": [
+   "iss-inflation-measure"
+  ],
+  "also": []
+ },
+ {
+  "id": "n-8020f86b46",
+  "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+  "date": "2027-01-01",
+  "published": "2026-12-31T23:20:27Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+  "desc": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports",
+  "keyFigure": "35%",
+  "dotpoints": [
+   "glb-protection"
+  ],
+  "also": [
+   {
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
+   }
+  ]
+ },
+ {
   "id": "n-c2b0ad0749",
   "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
   "date": "2027-01-01",
