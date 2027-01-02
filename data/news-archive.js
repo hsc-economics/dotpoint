@@ -2,6 +2,20 @@
 // original article; desc is the outlet's own one-line summary of it.
 globalThis.DP_NEWS_ARCHIVE = [
  {
+  "id": "n-da6b881729",
+  "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+  "date": "2027-01-02",
+  "published": "2027-01-02T08:00:45Z",
+  "outlet": "The Guardian",
+  "url": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+  "desc": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis",
+  "keyFigure": "",
+  "dotpoints": [
+   "gov-tax-reform"
+  ],
+  "also": []
+ },
+ {
   "id": "n-fbce25e4fa",
   "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
   "date": "2027-01-01",
